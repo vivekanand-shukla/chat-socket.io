@@ -11,10 +11,9 @@ const port = 3000;
 
 const app = express();
 const server = createServer(app);
-// https://chat-socket-io-ypo7.vercel.app/
 const io = new Server(server, {
   cors: {
-    origin: "https://chat-socket-io-ypo7.vercel.app",
+    origin: "http://localhost:5173",
     methods: ["GET", "POST"],
     credentials: true,
   },
@@ -22,7 +21,7 @@ const io = new Server(server, {
 
 app.use(
   cors({
-    origin: "https://chat-socket-io-ypo7.vercel.app",
+    origin: "http://localhost:5173",
     methods: ["GET", "POST"],
     credentials: true,
   })
