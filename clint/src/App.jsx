@@ -11,7 +11,7 @@ import {
 const App = () => {
   const socket = useMemo(
     () =>
-      io("http://localhost:3000", {
+      io("https://chat-socket-io-blush.vercel.app", {
         // withCredentials: true,
       }),
     []
